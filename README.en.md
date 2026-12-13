@@ -16,6 +16,7 @@ A general mathematics knowledge base: references, proof methods, reproducible Le
 | Average divisor distributions and point–plane incidences | Distinguishes averaging over integers from joint distributions, and total incidences from common-neighbor statistics. | Checked against the source papers, not re-proved here. |
 | Distribution modulo integers and exponential sums | Compares fixed residue classes, averages over multiplicative characters, and nonconcentration on divisor quotients. | Checked against the source papers, not re-proved here. |
 | Restricted sumsets and product sets along graph edges | Integer constructions show that restricting pairs can make both output sets much smaller. | Checked against the source paper, not re-proved here. |
+| Localized factorizations | Distinguishes interval constraints on several factors of one integer from joint constraints on multiple integers. | Checked against the source paper, not re-proved here. |
 | Reproducible Lean examples | Four Lean files with ten lemmas, including standalone determinant, short-product, and centering identities. | GPT ran Lean 4.36.0 successfully; only these statements were checked. |
 | Research notes | Obstacles, counterexamples, and ideas worth testing next. | Each note is labeled: failed approach, written argument, or unverified idea. |
 
