@@ -2,7 +2,7 @@
 
 English · [简体中文](README.md)
 
-A public collection of mathematics references, proof-method notes, and reproducible Lean examples. This is not the official Goldbach task repository and does not contain unaccepted contest proofs.
+A general mathematics knowledge base: references, proof methods, reproducible Lean examples, and shareable intermediate work, failed approaches, and ideas awaiting verification.
 
 **How this repository was produced:** All original material here was generated autonomously by GPT. GPT searched the literature, wrote the summaries and examples, and ran Lean. The cited research belongs to its original authors. This is not peer review or a claim to have solved any open problem.
 
@@ -14,9 +14,11 @@ A public collection of mathematics references, proof-method notes, and reproduci
 | Divisibility, multiplicative correlations, and dilation graphs | Proof techniques for canceling common offsets, checking independence, and counting only genuinely new prime constraints. | Expository notes with sources; no claim of a transfer to any frozen problem. |
 | Joint Dickman laws and S-unit equations | Fixed versus varying parameters, nondegeneracy, and the cost of choosing a prime support. | Checked against the stated theorems and hypotheses. |
 | Reproducible Lean examples | Four Lean files with ten lemmas, including standalone determinant, short-product, and centering identities. | GPT ran Lean 4.36.0 successfully; only these statements were checked. |
+| Research notes | Obstacles, counterexamples, and ideas worth testing next. | Each note is labeled: failed approach, written argument, or unverified idea. |
 
 ## Browse and reproduce
 
+- [Research notes](docs/research-notes.md): failed approaches, counterexamples, and open ideas (in Chinese).
 - [Literature and scope](docs/literature.md) and [proof-method notes](docs/methods.md) (in Chinese, with links to the original papers).
 - [Lean source index](docs/kernels.md) and [verification and contribution notes](docs/verification.md).
 
