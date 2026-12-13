@@ -20,5 +20,6 @@
 | [Bourgain：一般模数的和积与指数和](https://www.numdam.org/item/CRMATH_2007__344_6_349_0/) | 定理 1、2：模数可任意，但输入集合必须在足够大的约数投影上满足分散条件。 | 乘积指数和针对独立的输入集合和本原频率；带依赖的因子选择不能直接套用。 |
 | [Alon–Ruzsa–Solymosi：On Sums and Products Along the Edges, II](https://web.math.princeton.edu/~nalon/PDFS/sumprodII.pdf#page=2) | 定理 4：对每个 $0\le\nu\le2/3$，存在任意大的 $n$，使某个 $n$ 元整数集及其图有 $\widetilde{\Omega}(n^{1+\nu})$ 条边，沿边的和集与积集大小之和为 $\widetilde O(n^{4(1+\nu)/5})$。 | 波浪号隐藏对数因子。这是特定整数集与配对图的存在性构造，不是任意整数集的上界，也不是所有有序对的结论。 |
 | [Koukoulopoulos：Localized factorizations of integers](https://dms.umontreal.ca/~koukoulo/documents/publications/locfact.pdf#page=2) | 定理 1–2：多个因子分别落入 $(y_i,2y_i]$ 时，计数的是可如此分解的单个整数；定理 2 是 $(x/2,x]$ 内无平方因子整数的 $\varphi(n)/n$ 加权计数。 | 固定因子数，要求 $2^{k+1}\prod_i y_i\le x/y_1^\delta$；对数尺度的计数界并不控制两个不同整数同时满足因子条件的频率。 |
+| [Mudgal：Diameter-free estimates for the quadratic Vinogradov mean value theorem](https://doi.org/10.1112/plms.12489) | 定理 1.1：在非空有限实数集 $A$ 上，对一个固定次数 $d\ge2$ 的实多项式，同时比较两组各 $s\ge3$ 个输入之和与多项式值之和；计数至多 $\ll_{d,s}|A|^{2s-3+\eta_s}$，其中 $\eta_3=1/2$，$s\ge4$ 时 $\eta_s=(1/4-1/7246)2^{4-s}$。 | 上界独立于集合直径，但要求同一个非线性多项式；不适用于直线或随元组改变的函数。 |
 
 OpenAI Math 的 [007 Lean 范围](https://github.com/openai/math/blob/main/lean/docs/007.md)及 [012 Lean 范围](https://github.com/openai/math/blob/main/lean/docs/012.md)由原仓库说明，本资料库不声称独立复验两篇论文。
