@@ -11,6 +11,7 @@ A general mathematics knowledge base: references, proof methods, reproducible Le
 | Topic | What is included | Verification |
 | --- | --- | --- |
 | Additive energy and higher moments of smooth numbers | The parameter ranges of published bounds, and why a subpower saving is not a fixed-power saving. | Checked against source papers; those papers were not re-proved here. |
+| Smooth values of linear forms | Records the density, coefficient, and linear independence conditions for counting, distinguishing nilsequence orthogonality from counting itself. | Checked against the source theorem and proof; not re-proved here. |
 | Divisibility, multiplicative correlations, and dilation graphs | Proof techniques for canceling common offsets, checking independence, and counting only genuinely new prime constraints. | Expository notes with sources; no claim of a transfer to any frozen problem. |
 | Joint Dickman laws and S-unit equations | Fixed versus varying parameters, nondegeneracy, and the cost of choosing a prime support. | Checked against the stated theorems and hypotheses. |
 | Average divisor distributions and point–plane incidences | Distinguishes averaging over integers from joint distributions, and total incidences from common-neighbor statistics. | Checked against the source papers, not re-proved here. |
