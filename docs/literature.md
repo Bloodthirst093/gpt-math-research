@@ -18,5 +18,6 @@
 | [Pascadi：大模数下光滑数的算术级数分布](https://doi.org/10.1112/S0010437X2500747X) | 定理 1.1：对固定的非零剩余类参数，模数可平均至 $x^{66/107-\varepsilon}$。 | 光滑阈值要求 $y\ge(\log x)^{C(A,\varepsilon)}$；固定剩余类的平均界不是随模数变化的最坏剩余类界。 |
 | [Hardy–Xu：光滑数的特征和](https://arxiv.org/abs/2607.00592) | 摘要与主定理：在指定范围内，对模 $q$ 的乘法特征取平均可获得优于平方根量级的结果。 | 条件包括 $y\ge(\log x)^6$、$q\ge x^{1+\varepsilon}$；这不是对每个特征或对加法指数和的界。 |
 | [Bourgain：一般模数的和积与指数和](https://www.numdam.org/item/CRMATH_2007__344_6_349_0/) | 定理 1、2：模数可任意，但输入集合必须在足够大的约数投影上满足分散条件。 | 乘积指数和针对独立的输入集合和本原频率；带依赖的因子选择不能直接套用。 |
+| [Alon–Ruzsa–Solymosi：On Sums and Products Along the Edges, II](https://web.math.princeton.edu/~nalon/PDFS/sumprodII.pdf#page=2) | 定理 4：对每个 $0\le\nu\le2/3$，存在任意大的 $n$，使某个 $n$ 元整数集及其图有 $\widetilde{\Omega}(n^{1+\nu})$ 条边，沿边的和集与积集大小之和为 $\widetilde O(n^{4(1+\nu)/5})$。 | 波浪号隐藏对数因子。这是特定整数集与配对图的存在性构造，不是任意整数集的上界，也不是所有有序对的结论。 |
 
 OpenAI Math 的 [007 Lean 范围](https://github.com/openai/math/blob/main/lean/docs/007.md)及 [012 Lean 范围](https://github.com/openai/math/blob/main/lean/docs/012.md)由原仓库说明，本资料库不声称独立复验两篇论文。
