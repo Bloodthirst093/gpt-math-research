@@ -5,6 +5,7 @@
 | 文献 | 读哪里 | 要留意的限制 |
 | --- | --- | --- |
 | [Harper–Matthiesen–Shparlinski：Bounding the Additive Energy of Smooth Numbers](https://arxiv.org/abs/2612.05935) | 定理 1.1；§2.3、§3.4 的因子分解与计数 | 覆盖对数幂光滑阈值；给的是相对于平凡界的次幂节省，不要写成固定幂节省。 |
+| [de la Bretèche–Drappeau：多项式的光滑值](https://ems.press/journals/jems/articles/16725) | 定理 1.3、式 (1.5)、§4：保留一个因子的光滑性，用另一个因子上的光滑除数转为算术级数计数。 | 固定整系数多项式有至少两个不成比例的一次因子时，上界为 `x ρ(u)^(8/5+o(1))`，其中 `u=log x/log y`。此结论要求 `y ≥ (log x)^ψ(x)`、`ψ(x)→∞` 且 `y≤x`；不据此外推到固定对数幂阈值或随规模变化的系数。 |
 | [Matthiesen–Wang：Smooth Numbers Are Orthogonal to Nilsequences](https://arxiv.org/pdf/2211.16892v2#page=4) | 定理 1.3、§10.3：用伪随机上界函数与广义 von Neumann 定理从幂零序列正交转到线性型计数。 | 线性型须两两在有理数域上线性无关；固定正体积凸域内的加权渐近式要求 `Ψ(N,y) > N/(log N)^8`，且 `½(log N)^3 ≤ y′ ≤ (log N)^K′`、`y ≤ N^η`。误差依赖系数界，不能当作对增长系数或更稀疏集合的统一估计。 |
 | [Majeed–Shparlinski：光滑数指数和的偶数阶矩](https://arxiv.org/abs/2506.22192) | 定理 1.1、1.3；检查阶数和光滑阈值 | 对六阶矩，两个定理的非平凡参数范围分别为 K>7 与 6<K<9，不能外推到 K=3/2。 |
 | [OpenAI Math 007：乘法函数的通常二点相关](https://github.com/openai/math/blob/main/preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf) | 引理 6.1：复制标签、相减消去偏移，再用秩与素因子个数计数；引理 7.2：森林编码。 | 高秩和独立性是实质条件。不要把来自同一等式的多条整除条件算成独立条件。 |
