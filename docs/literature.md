@@ -9,4 +9,9 @@
 | [OpenAI Math 007：乘法函数的通常二点相关](https://github.com/openai/math/blob/main/preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf) | 引理 6.1：复制标签、相减消去偏移，再用秩与素因子个数计数；引理 7.2：森林编码。 | 高秩和独立性是实质条件。不要把来自同一等式的多条整除条件算成独立条件。 |
 | [OpenAI Math 012：相邻整数的联合 Dickman 定律](https://github.com/openai/math/blob/main/preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/paper.pdf) | [端点分解与傅里叶检测](https://github.com/openai/math/blob/main/preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/build/sections/kernel.tex) | 定理使用固定幂指数，不能直接令指数随规模趋零。 |
 
+| [OpenAI Math 011：加权伸缩图与光滑平移素数](https://github.com/openai/math/blob/main/preprints/Weighted-Dilation-Graphs-Smooth-Shifted-Primes-and-Totient-Fibers-September-24-2026/paper.pdf) | 定理 3.5、4.1、6.1；§6.5 的精确换元。 | 伸缩图对重复素数保留相关性；正文的粗因子假设不能随意删掉。 |
+| [Evertse–Schlickewei–Schmidt：乘法群中的线性方程](https://annals.math.princeton.edu/2002/155-3/p04) | 定理 1.1；与 [Bourgain 等 §5](https://arxiv.org/abs/1210.6429) 对读如何用于加法矩。 | 必须排除真零子和；素数集若随样本变化，枚举其选择还会产生额外代价。 |
+| [Harper：光滑数指数和限制估计](https://arxiv.org/abs/1408.1662) | 定理 2.1；核对适用的光滑阈值与矩阶。 | 范围依赖矩阶，不要把结论直接移到更稀疏的尺度。 |
+| [Baker–Munsch–Shparlinski：稀疏模数大筛](https://arxiv.org/abs/2103.12659) | 定理 1.1；检查模数集的算术输入。 | 若大筛本身需要相关集合的能量界，不能拿它循环地证明同一个界。 |
+
 OpenAI Math 的 [007 Lean 范围](https://github.com/openai/math/blob/main/lean/docs/007.md)及 [012 Lean 范围](https://github.com/openai/math/blob/main/lean/docs/012.md)由原仓库说明，本资料库不声称独立复验两篇论文。
