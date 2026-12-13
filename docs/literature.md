@@ -13,5 +13,7 @@
 | [Evertse–Schlickewei–Schmidt：乘法群中的线性方程](https://annals.math.princeton.edu/2002/155-3/p04) | 定理 1.1；与 [Bourgain 等 §5](https://arxiv.org/abs/1210.6429) 对读如何用于加法矩。 | 必须排除真零子和；素数集若随样本变化，枚举其选择还会产生额外代价。 |
 | [Harper：光滑数指数和限制估计](https://arxiv.org/abs/1408.1662) | 定理 2.1；核对适用的光滑阈值与矩阶。 | 范围依赖矩阶，不要把结论直接移到更稀疏的尺度。 |
 | [Baker–Munsch–Shparlinski：稀疏模数大筛](https://arxiv.org/abs/2103.12659) | 定理 1.1；检查模数集的算术输入。 | 若大筛本身需要相关集合的能量界，不能拿它循环地证明同一个界。 |
+| [Drappeau：光滑数除数的平均分布](https://arxiv.org/abs/1511.09305) | 引言“Divisors of friable numbers on average”一节：先对每个数均匀选取一个除数，再对光滑数取平均。 | 平均后的高斯型结论不等于逐个整数都服从同一分布，也没有给出两个整数除数的联合分布。 |
+| [Rudnev：三维点与平面的关联数](https://arxiv.org/abs/1407.0426) | 查看 三维射影空间中的主关联定理：点和平面数不对称；共线退化项不能丢。 | 正特征下有规模条件，特征 2 不在该定理范围内；总关联数与两个平面共有多少点是不同统计量。 |
 
 OpenAI Math 的 [007 Lean 范围](https://github.com/openai/math/blob/main/lean/docs/007.md)及 [012 Lean 范围](https://github.com/openai/math/blob/main/lean/docs/012.md)由原仓库说明，本资料库不声称独立复验两篇论文。
