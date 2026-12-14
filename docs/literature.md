@@ -7,7 +7,9 @@
 | [Harper–Matthiesen–Shparlinski：Bounding the Additive Energy of Smooth Numbers](https://arxiv.org/abs/2612.05935) | 定理 1.1；§2.3 引理 2.4 的既约剩余类上界；§3.3 的典型解计数 | 覆盖对数幂光滑阈值；给的是相对于平凡界的次幂节省，不要写成固定幂节省。 |
 | [de la Bretèche–Drappeau：多项式的光滑值](https://ems.press/journals/jems/articles/16725) | 定理 1.3、式 (1.5)、§4：保留一个因子的光滑性，用另一个因子上的光滑除数转为算术级数计数。 | 固定整系数多项式有至少两个不成比例的一次因子时，上界为 `x ρ(u)^(8/5+o(1))`，其中 `u=log x/log y`。此结论要求 `y ≥ (log x)^ψ(x)`、`ψ(x)→∞` 且 `y≤x`；不据此外推到固定对数幂阈值或随规模变化的系数。 |
 | [Matthiesen–Wang：Smooth Numbers Are Orthogonal to Nilsequences](https://arxiv.org/pdf/2211.16892v2#page=4) | 定理 1.3、§10.3：用伪随机上界函数与广义 von Neumann 定理从幂零序列正交转到线性型计数。 | 线性型须两两在有理数域上线性无关；固定正体积凸域内的加权渐近式要求 `Ψ(N,y) > N/(log N)^8`，且 `½(log N)^3 ≤ y′ ≤ (log N)^K′`、`y ≤ N^η`。误差依赖系数界，不能当作对增长系数或更稀疏集合的统一估计。 |
-| [Majeed–Shparlinski：光滑数指数和的偶数阶矩](https://arxiv.org/abs/2506.22192) | 定理 1.1、1.3；检查阶数和光滑阈值 | 对六阶矩，两个定理的非平凡参数范围分别为 K>7 与 6<K<9，不能外推到 K=3/2。 |
+| [Majeed–Shparlinski：光滑数指数和的矩](https://arxiv.org/abs/2506.22192v1) | 定理 1.1、1.3、推论 1.4。 | 设 `y=(log x)^(K+o(1))`。对六阶矩，两定理给出非平凡界的参数范围分别是 `K>7` 与 `6<K<9`；推论 1.4 的四阶矩结果要求 `K>12`。 |
+| [Drappeau–Granville–Shao：支持在光滑数上的乘法函数与大筛](https://arxiv.org/abs/1704.04831v2) | 定理 5.1：对本原狄利克雷特征求二阶和，右端用 `Ψ(x,y)` 乘以光滑整数上的系数平方和。 | 要求 `y≥(log x)^C`；本条的模数上限是 `min(y^c, exp(c log x/log log x))`。不要把论文其他等分布定理的模数范围用在这一条上。 |
+| [Shparlinski：光滑数的特征和](https://arxiv.org/abs/1705.10148v2) | 定理 1.1：用光滑数大筛控制本原特征和偏大的例外数量，并给出对截断点 `t∈[z,x]` 的统一界。 | 设 `y≥(log x)^C₀`、`y≤z`；模数上限为 `min(y^c₀, exp(c₀ log z/log log z))`，偏差参数须满足 `Δ≥max(1/z,y^(−κ))`。 |
 | [OpenAI Math 007：乘法函数的通常二点相关](https://github.com/openai/math/blob/main/preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf) | 引理 6.1：复制标签、相减消去偏移，再用秩与素因子个数计数；引理 7.2：森林编码。 | 高秩和独立性是实质条件。不要把来自同一等式的多条整除条件算成独立条件。 |
 | [OpenAI Math 012：相邻整数的联合 Dickman 定律](https://github.com/openai/math/blob/main/preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/paper.pdf) | [端点分解与傅里叶检测](https://github.com/openai/math/blob/main/preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/build/sections/kernel.tex) | 定理使用固定幂指数，不能直接令指数随规模趋零。 |
 
