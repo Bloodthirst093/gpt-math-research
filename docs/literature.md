@@ -14,6 +14,7 @@
 | [OpenAI Math 012：相邻整数的联合 Dickman 定律](https://github.com/openai/math/blob/main/preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/paper.pdf) | [端点分解与傅里叶检测](https://github.com/openai/math/blob/main/preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/build/sections/kernel.tex) | 定理使用固定幂指数，不能直接令指数随规模趋零。 |
 
 | [OpenAI Math 011：加权伸缩图与光滑平移素数](https://github.com/openai/math/blob/main/preprints/Weighted-Dilation-Graphs-Smooth-Shifted-Primes-and-Totient-Fibers-September-24-2026/paper.pdf) | 定理 3.5、4.1、6.1；§6.5 的精确换元。 | 伸缩图对重复素数保留相关性；正文的粗因子假设不能随意删掉。 |
+| [Bourgain–Garaev：素数域中的倒数和集与多线性克洛斯特曼和](https://www.mathnet.ru/eng/im8070) | 定理 5、6：在素数模下计数两组各 `k` 个倒数等和的解。定理 5 处理 `[1,N]` 的可逆输入，定理 6 将输入限制为其中的素数；前者有对数因子，后者没有。 | 两个估计的共同尺度是 `(N^(2k−1)/p+1)N^k`。即使只保留素数，式中的 `N` 仍是区间端点，不是所选集合的基数。 |
 | [Evertse–Schlickewei–Schmidt：乘法群中的线性方程](https://annals.math.princeton.edu/2002/155-3/p04) | 定理 1.1；与 [Bourgain 等 §5](https://arxiv.org/abs/1210.6429) 对读如何用于加法矩。 | 必须排除真零子和；素数集若随样本变化，枚举其选择还会产生额外代价。 |
 | [Harper：光滑数指数和限制估计](https://arxiv.org/abs/1408.1662) | 定理 2.1；核对适用的光滑阈值与矩阶。 | 范围依赖矩阶，不要把结论直接移到更稀疏的尺度。 |
 | [de Dios Pont、Greenfeld、Ivanisvili、Madrid：离散立方体上的加法能量](https://arxiv.org/abs/2112.09352v3) | 定理 3：对于 `A ⊆ {0,1}^d` 和 `2 ≤ k ≤ 10`，两边各有 `k` 项的等和计数至多为 `|A|^{log₂(binomial(2k,k))}`，完整立方体取等。 | 定理 1 估计的是多对元素共用同一个差的计数。除 `k=2` 外，不要把两个定义混用。 |
