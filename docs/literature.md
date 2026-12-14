@@ -16,6 +16,8 @@
 | [OpenAI Math 011：加权伸缩图与光滑平移素数](https://github.com/openai/math/blob/main/preprints/Weighted-Dilation-Graphs-Smooth-Shifted-Primes-and-Totient-Fibers-September-24-2026/paper.pdf) | 定理 3.5、4.1、6.1；§6.5 的精确换元。 | 伸缩图对重复素数保留相关性；正文的粗因子假设不能随意删掉。 |
 | [Evertse–Schlickewei–Schmidt：乘法群中的线性方程](https://annals.math.princeton.edu/2002/155-3/p04) | 定理 1.1；与 [Bourgain 等 §5](https://arxiv.org/abs/1210.6429) 对读如何用于加法矩。 | 必须排除真零子和；素数集若随样本变化，枚举其选择还会产生额外代价。 |
 | [Harper：光滑数指数和限制估计](https://arxiv.org/abs/1408.1662) | 定理 2.1；核对适用的光滑阈值与矩阶。 | 范围依赖矩阶，不要把结论直接移到更稀疏的尺度。 |
+| [de Dios Pont、Greenfeld、Ivanisvili、Madrid：离散立方体上的加法能量](https://arxiv.org/abs/2112.09352v3) | 定理 3：对于 `A ⊆ {0,1}^d` 和 `2 ≤ k ≤ 10`，两边各有 `k` 项的等和计数至多为 `|A|^{log₂(binomial(2k,k))}`，完整立方体取等。 | 定理 1 估计的是多对元素共用同一个差的计数。除 `k=2` 外，不要把两个定义混用。 |
+| [Shao–Sun：离散立方体上的高阶加法能量](https://arxiv.org/abs/2610.07490v1) | 推论 1.1 与命题 5.1：利用一维傅里叶范数不等式刻画 `A ⊆ {0,…,n−1}^d` 的最优能量指数，并给出固定 `m ≥ 2`、`n → ∞` 的渐近式。 | 结论在原坐标的整数格点上计数；投影后是否出现新的等和关系，需另外核验。 |
 | [Baker–Munsch–Shparlinski：稀疏模数大筛](https://arxiv.org/abs/2103.12659) | 定理 1.1；检查模数集的算术输入。 | 若大筛本身需要相关集合的能量界，不能拿它循环地证明同一个界。 |
 | [Drappeau：光滑数除数的平均分布](https://arxiv.org/abs/1511.09305) | 引言“Divisors of friable numbers on average”一节：先对每个数均匀选取一个除数，再对光滑数取平均。 | 平均后的高斯型结论不等于逐个整数都服从同一分布，也没有给出两个整数除数的联合分布。 |
 | [Rudnev：三维点与平面的关联数](https://arxiv.org/abs/1407.0426) | 查看 三维射影空间中的主关联定理：点和平面数不对称；共线退化项不能丢。 | 正特征下有规模条件，特征 2 不在该定理范围内；总关联数与两个平面共有多少点是不同统计量。 |
