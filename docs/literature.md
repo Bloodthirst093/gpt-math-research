@@ -60,3 +60,4 @@
 
 OpenAI Math 的 [007 Lean 范围](https://github.com/openai/math/blob/main/lean/docs/007.md)及 [012 Lean 范围](https://github.com/openai/math/blob/main/lean/docs/012.md)由原仓库说明，本资料库不声称独立复验两篇论文。
 | [Khalid Younis：短区间里的光滑数渐近式](https://arxiv.org/pdf/2409.05761#page=2) | 定理 1.1–1.3 与式 (1.2)：区分无条件区间密度渐近式、精细主项和 RH 下的版本。 | 无条件版本要求固定 `θ>17/30`、`x^θ≤h≤x` 及 `y≥exp(C(log x)^(2/3)(log log x)^(4/3))`。在 RH 下也仍需 `y≥(log x)^K`、`K=K(θ)>2`；短区间单点密度不等于联合相关估计。 |
+| [Schoen–Shkredov：卷积的高阶矩](https://arxiv.org/pdf/1110.2986#page=5) | §3，式 (11)–(12)：用多重平移的交集与对角嵌入改写差表示数的高阶矩。 | 这里的矩是对固定差值的表示数取幂，不是两边各有多项的等和计数。恒等式本身不提供指定同余类上的节省。 |
