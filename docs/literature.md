@@ -54,5 +54,6 @@
 | [Harper：On finding many solutions to S-unit equations](https://arxiv.org/pdf/1108.3819#page=4) | 定理 1：固定任意 $\varepsilon>0$，存在任意大的有限素数集 $S$，使得 $a+1=c$ 有至少 $\exp(|S|^{1/6-\varepsilon})$ 个素因子都在 $S$ 中的整数解。 | §3.1 先找反复出现的乘子，再将其素因子加入 $S$。这是可选取 $S$ 的下界，不是给定素数集的估计。 |
 | [Bourgain、Garaev：Kloosterman sums in residue rings](https://arxiv.org/pdf/1309.1124v1#page=2) | v1 定理 1：对区间 $[1,N]$（$N\ge2$）内模 $m$ 可逆的整数，两个各含 $k$ 项的模逆元和相等，其有序解数为 $\ll_k (\log N)^{4k^2}(1+N^{2k-1}/m)N^k$；定理 2 的素数变量版可去掉对数因子。 | 允许合数模数；$N$ 是原区间长度，不是稀疏子集的基数。 |
 | [Hanson、Rudnev、Shkredov、Zhelezov：The sum-product problem for integers with few prime factors](https://doi.org/10.1112/S0010437X24007735) | 定理 5.1、推论 5.2：按固定的 $r$ 个素数的赋值向量拆分整数频率；对 $1<q<\infty$，原三角多项式的 $L^q$ 范数由各块的平方函数控制，代价 $C_q^r$。取 $q=4$ 得到不同赋值块之间的加法能量和。 | 固定的是整套素数名单，而不是每个整数各自使用的素因子数；$C_q$ 只依赖 $q$，总代价仍随名单长度增长。 |
+| [Ostergaard、Pigno、Pinner：Evaluating prime power Gauss and Jacobi sums](https://doi.org/10.5556/j.tkjm.48.2017.1866) | 定理 2.1、2.2：给出素数幂模数的 Gauss 和以及右端为 $p^n$ 的 Jacobi 和公式。定理 2.2 在 $0\le n<m$ 且至少一个模 $p^m$ 的特征为本原时，把 Jacobi 和写成 Gauss 和的乘积。 | 特征乘积必须能由模 $p^{m-n}$ 的特征诱导，否则该和为零；不能忽略本原性条件。 |
 
 OpenAI Math 的 [007 Lean 范围](https://github.com/openai/math/blob/main/lean/docs/007.md)及 [012 Lean 范围](https://github.com/openai/math/blob/main/lean/docs/012.md)由原仓库说明，本资料库不声称独立复验两篇论文。
