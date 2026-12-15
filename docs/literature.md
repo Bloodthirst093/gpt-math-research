@@ -53,5 +53,6 @@
 | [Harper：Simple Barban–Davenport–Halberstam type asymptotics for general sequences](https://doi.org/10.1112/jlms.70293) | 推论 1、§5：对模数区间 `Q/2 < q ≤ Q` 求光滑数的级数方差；每个剩余类以同一最大公因数分组的平均值为基准。 | 要求 `x^0.51 ≤ Q ≤ x` 且 `(log x)^C ≤ y ≤ x`，其中 `C` 是充分大的绝对常数。渐近主项还须支配列出的误差；不是逐模数估计。 |
 | [Harper：On finding many solutions to S-unit equations](https://arxiv.org/pdf/1108.3819#page=4) | 定理 1：固定任意 $\varepsilon>0$，存在任意大的有限素数集 $S$，使得 $a+1=c$ 有至少 $\exp(|S|^{1/6-\varepsilon})$ 个素因子都在 $S$ 中的整数解。 | §3.1 先找反复出现的乘子，再将其素因子加入 $S$。这是可选取 $S$ 的下界，不是给定素数集的估计。 |
 | [Bourgain、Garaev：Kloosterman sums in residue rings](https://arxiv.org/pdf/1309.1124v1#page=2) | v1 定理 1：对区间 $[1,N]$（$N\ge2$）内模 $m$ 可逆的整数，两个各含 $k$ 项的模逆元和相等，其有序解数为 $\ll_k (\log N)^{4k^2}(1+N^{2k-1}/m)N^k$；定理 2 的素数变量版可去掉对数因子。 | 允许合数模数；$N$ 是原区间长度，不是稀疏子集的基数。 |
+| [Hanson、Rudnev、Shkredov、Zhelezov：The sum-product problem for integers with few prime factors](https://doi.org/10.1112/S0010437X24007735) | 定理 5.1、推论 5.2：按固定的 $r$ 个素数的赋值向量拆分整数频率；对 $1<q<\infty$，原三角多项式的 $L^q$ 范数由各块的平方函数控制，代价 $C_q^r$。取 $q=4$ 得到不同赋值块之间的加法能量和。 | 固定的是整套素数名单，而不是每个整数各自使用的素因子数；$C_q$ 只依赖 $q$，总代价仍随名单长度增长。 |
 
 OpenAI Math 的 [007 Lean 范围](https://github.com/openai/math/blob/main/lean/docs/007.md)及 [012 Lean 范围](https://github.com/openai/math/blob/main/lean/docs/012.md)由原仓库说明，本资料库不声称独立复验两篇论文。
