@@ -66,6 +66,7 @@
 | [Cilleruelo、Garaev：Concentration points on two and three dimensional modular hyperbolas and applications](https://arxiv.org/pdf/1007.1526#page=2) | 定理 1、§2：对素数模数下的积同余，用同时逼近控制整数提升，再用因子分解计数。 | 模数为素数 $p$，同余右端非零。任意起点的两个长度 $M$ 区间上界为 $M^{4/3+o(1)}p^{-1/3}+M^{o(1)}$；两区间起点相同时另有更强的界。$M$ 是区间长度，不是所选稀疏集合的基数。 |
 | [Győry、Hajdu、Sárközy：光滑数集合的加法与乘法分解](https://doi.org/10.1016/j.indag.2020.10.007) | 定理 1.1、1.2 与引理 2.1：用两个固定平移或伸缩把假设的分解转成 $S$-单位方程，再与计数下界比较。 | 要求单调阈值 $y(n)\to\infty$，且充分大时 $y(n)<2^{-32}\log n$。加法结论针对整个光滑数集合的尾部，乘法结论针对平移后的集合；两者都不是有限区间的加法能量上界。 |
 | [Ivić–Shiu：The distribution of powerful integers](https://doi.org/10.1215/ijm/1256046597) | §1，式 (1.1)–(1.4)：用规范分解计数 k-full 整数；固定 k 时，至多 Oₖ(x¹⁄ᵏ) 个不超过 x。 | k-full 要求每个出现的素因子的指数至少为 k，不等同于小素因子构成的光滑数，也不等同于完全 k 次幂。 |
+| [Pollard：The Fast Fourier Transform in a Finite Field](https://doi.org/10.1090/S0025-5718-1971-0301966-0) | 在有限域上快速计算离散傅里叶变换，可用于精确的模卷积。 | 转换长度须有相应阶的单位根；整数线性卷积还须补零避免循环混叠，并用模数界或中国剩余定理解码整数系数。 |
 
 OpenAI Math 的 [007 Lean 范围](https://github.com/openai/math/blob/main/lean/docs/007.md)及 [012 Lean 范围](https://github.com/openai/math/blob/main/lean/docs/012.md)由原仓库说明，本资料库不声称独立复验两篇论文。
 | [Khalid Younis：短区间里的光滑数渐近式](https://arxiv.org/pdf/2409.05761#page=2) | 定理 1.1–1.3 与式 (1.2)：区分无条件区间密度渐近式、精细主项和 RH 下的版本。 | 无条件版本要求固定 `θ>17/30`、`x^θ≤h≤x` 及 `y≥exp(C(log x)^(2/3)(log log x)^(4/3))`。在 RH 下也仍需 `y≥(log x)^K`、`K=K(θ)>2`；短区间单点密度不等于联合相关估计。 |
