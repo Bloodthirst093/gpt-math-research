@@ -4,6 +4,7 @@
 
 | 文献 | 读哪里 | 要留意的限制 |
 | --- | --- | --- |
+| [Vershynin：High-Dimensional Probability（第 2 版）](https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-2.pdf) | §2.9 定理 2.9.5：独立、有界、中心化随机变量之和的 Bernstein 不等式，同时使用总方差和单项上界。 | 应作用于独立随机项；多个检验之间无需独立即可用并集界，但必须分别验证每个检验的尾界。 |
 | [Stanley：组合数学中的 Smith 标准形](https://arxiv.org/abs/1602.00166) | §2.2 定理 2.3 的余核描述；§2.3 定理 2.4 用子式的最大公约数计算不变因子。 | 可用于核对整数线性系统的格指数和有限模计数；不能据此推断稀疏整数子集在各剩余类中的分布。 |
 | [Elsholtz–Planitzer：单位分数和与近似参数化](https://pmc.ncbi.nlm.nih.gov/articles/PMC8248158/) | §2 的相对最大公约数、式 (9) 的不可比下标互素性，以及 §3 用部分参数控制剩余自由度的计数方法。 | 原文研究固定有理数的单位分数表示；相对最大公约数可作为通用分解参考，原文的计数上界不能直接移用于其他加法方程。 |
 | [Harper–Matthiesen–Shparlinski：Bounding the Additive Energy of Smooth Numbers](https://arxiv.org/abs/2612.05935) | 定理 1.1；§2.3 引理 2.4 的既约剩余类上界；§3.3 的典型解计数 | 覆盖对数幂光滑阈值；给的是相对于平凡界的次幂节省，不要写成固定幂节省。 |
