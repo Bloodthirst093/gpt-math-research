@@ -4,6 +4,7 @@
 
 | 文献 | 读哪里 | 要留意的限制 |
 | --- | --- | --- |
+| [Elsholtz–Planitzer：单位分数和与近似参数化](https://pmc.ncbi.nlm.nih.gov/articles/PMC8248158/) | §2 的相对最大公约数、式 (9) 的不可比下标互素性，以及 §3 用部分参数控制剩余自由度的计数方法。 | 原文研究固定有理数的单位分数表示；相对最大公约数可作为通用分解参考，原文的计数上界不能直接移用于其他加法方程。 |
 | [Harper–Matthiesen–Shparlinski：Bounding the Additive Energy of Smooth Numbers](https://arxiv.org/abs/2612.05935) | 定理 1.1；§2.3 引理 2.4 的既约剩余类上界；§3.3 的典型解计数 | 覆盖对数幂光滑阈值；给的是相对于平凡界的次幂节省，不要写成固定幂节省。 |
 | [de la Bretèche–Drappeau：多项式的光滑值](https://ems.press/journals/jems/articles/16725) | 定理 1.3、式 (1.5)、§4：保留一个因子的光滑性，用另一个因子上的光滑除数转为算术级数计数。 | 固定整系数多项式有至少两个不成比例的一次因子时，上界为 `x ρ(u)^(8/5+o(1))`，其中 `u=log x/log y`。此结论要求 `y ≥ (log x)^ψ(x)`、`ψ(x)→∞` 且 `y≤x`；不据此外推到固定对数幂阈值或随规模变化的系数。 |
 | [Matthiesen–Wang：Smooth Numbers Are Orthogonal to Nilsequences](https://arxiv.org/pdf/2211.16892v2#page=4) | 定理 1.3、§10.3：用伪随机上界函数与广义 von Neumann 定理从幂零序列正交转到线性型计数。 | 线性型须两两在有理数域上线性无关；固定正体积凸域内的加权渐近式要求 `Ψ(N,y) > N/log_8 N`，且 `½ log_3 N ≤ y′ ≤ (log N)^K′`、`y ≤ N^η`；这里 `log_k` 是迭代 k 次的对数，不是对数的 k 次幂。误差依赖系数界，不能当作对增长系数或更稀疏集合的统一估计。 |
