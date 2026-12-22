@@ -14,6 +14,81 @@
 
 **状态：失败路线；有精确反例。** 对 q≥2，将 q 个 q 次单位根相加得零，而绝对值之和等于 q。因此不能从绝对值上界的失败推断原有符号目标也失败。先分离确实可以单独估计的项，剩余部分再决定是否必须保留相位。
 
+## F04 分别相同的两个模分布不能决定整数加性能量
+
+**状态：纸笔论证；附精确有限检验（未做 Lean 形式化）。**
+
+取素数 $p\ge5$，$p\equiv2\pmod3$，并令 $q=2p+1$。记 $[z]_p$ 为 $z$ 模 $p$ 在 $0,\ldots,p-1$ 中的代表元。定义
+$
+A=\{0,1,\ldots,p-1\},\qquad
+f(x)=[x^3]_p,\qquad
+b_x=f(x)+q[x-f(x)]_p,\qquad B=\{b_x:x\in A\}.
+$
+对于有限整数集 $C$，定义加性能量 $E(C)=\#\{(a,b,c,d)\in C^4:a+b=c+d\}$（计有序四元组）。则 $A,B\subset[0,pq)$、$|A|=|B|=p$，并且分别模 $p$ 和模 $q$ 的完整重数分布相同，但
+$
+E(A)=\frac{2p^3+p}{3},\qquad E(B)=3p^2-9p+15.
+$
+因此 $E(A)/E(B)\sim 2p/9$ 随 $p$ 增长而无界。
+
+### 证明
+
+- 因为 $q\equiv1\pmod p$，所以 $b_x\equiv x\pmod p$，从而 $B$ 中的元素互异；另一方面 $b_x\equiv f(x)\pmod q$。模 $p$ 的非零元素形成阶为 $p-1$ 的循环群，且 $\gcd(3,p-1)=1$，所以 $f$ 是排列。模两个模数分别检查，$A,B$ 都在剩余类 $0,\ldots,p-1$ 中各有一个元素；其余类为零。由定义 $0\le b_x\le(q+1)(p-1)<pq$。
+- $A$ 的有序数对和重数依次为 $1,2,\ldots,p-1,p,p-1,\ldots,1$，故 $E(A)=p^2+2\sum_{j=1}^{p-1}j^2=(2p^3+p)/3$。
+- 若 $b_x+b_y=b_u+b_v$，模 $p$ 得 $x+y\equiv u+v\equiv s$。模 $q$ 得 $f(x)+f(y)\equiv f(u)+f(v)$；两边都在 $[0,2p-2]$，小于 $q$，故为整数等式。再模 $p$ 得 $x^3+y^3\equiv u^3+v^3$。若 $s\ne0$，由 $x^3+y^3\equiv s^3-3sxy$ 得 $xy\equiv uv$，两对是同一个二次多项式的根，故无序对 $\{x,y\}=\{u,v\}$（含重数）。这些等和只贡献数对换序的基本项 $2p^2-p$ 的一部分。
+- 若 $s=0$，则有 $(0,0)$ 或 $y=p-x$、$1\le x<p$。第一对的和为零。其余有 $f(x)+f(y)=p$。若 $[x-f(x)]_p=0$，即 $x=\pm1\pmod p$（非零），这两个有序数对的和为 $p$；否则两个相反的非零代表元之和为 $p$，于是另 $p-3$ 个有序数对的和全为 $p+pq$。三个和互异，也不会与 $s\ne0$ 的数对和相等（模 $p$ 已区分）。其中最后一个重数为 $p-3$ 的和增加 $(p-3)^2-2(p-3)$ 项；其余两组只贡献基本项。因此 $E(B)=2p^2-p+(p-3)^2-2(p-3)=3p^2-9p+15$。
+
+满足 $p\equiv2\pmod3$ 的素数有无穷多个：若只有有限多个，取其乘积 $R$，则 $3R-1$ 必有一个模 $3$ 余 $2$ 的素因子，但它不整除 $R$，矛盾。
+
+**适用范围：** 这是一般整数集反例，仅证明分开的模重数信息不能单独决定整数加性能量，不能推出联合模分布也相同；并未要求两集元素具有其他算术性质。
+
+### 精确复算
+
+将以下 JavaScript 保存为文件并用 Node.js 运行。枚举 $5\le p\le509$ 的全部 50 个满足条件的素数，检查集合、两张重数表、两条能量公式，共计 8,180,356 个有序数对（两集之和）。本库独立执行了下列代码，全部通过。
+
+```js
+const prime = n => {
+  if (n < 2) return false;
+  for (let d = 2; d * d <= n; d++) if (n % d === 0) return false;
+  return true;
+};
+const histogram = (A, m) => {
+  const h = Array(m).fill(0);
+  for (const a of A) h[a % m]++;
+  return h;
+};
+const energy = A => {
+  const r = new Map();
+  for (const a of A) for (const b of A)
+    r.set(a + b, (r.get(a + b) || 0) + 1);
+  return [...r.values()].reduce((s, v) => s + v * v, 0);
+};
+let checked = 0, pairs = 0;
+for (let p = 5; p <= 509; p++) {
+  if (!prime(p) || p % 3 !== 2) continue;
+  const q = 2 * p + 1;
+  const A = Array.from({length: p}, (_, x) => x);
+  const B = A.map(x => {
+    const f = x ** 3 % p;
+    return f + q * ((x - f + p) % p);
+  });
+  if (new Set(B).size !== p || !B.every(b => 0 <= b && b < p * q))
+    throw Error("set check failed: " + p);
+  for (const m of [p, q]) {
+    const hb = histogram(B, m);
+    if (histogram(A, m).some((v, i) => v !== hb[i]))
+      throw Error("histogram check failed: " + p);
+  }
+  if (energy(A) !== (2 * p ** 3 + p) / 3 ||
+      energy(B) !== 3 * p ** 2 - 9 * p + 15)
+    throw Error("energy check failed: " + p);
+  checked++;
+  pairs += 2 * p * p;
+}
+console.log({checked, pairs});
+```
+
+预期输出：`{ checked: 50, pairs: 8180356 }`。例如 $p=5$ 时 $E(A)=85,E(B)=45$；$p=509$ 时分别为 $87,914,989$ 和 $772,677$。有限检验用于辅助复现，普遍结论来自上述纸笔论证。
+
 ## U01 先按约束秩分组，再选择估计工具
 
 **状态：待验证的一般策略。** 尝试先从精确方程中抽出标签矩阵，按消元后的秩分组：高秩用概率或计数界，低秩尝试从重复标签结构直接数。测试标准是同时给出每组的参数代价和解的上界；如果只是将低秩组换个名字，没给新上界，就不能声称有进展。
