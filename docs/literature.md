@@ -10,7 +10,7 @@
 | [Vershynin：High-Dimensional Probability（第 2 版）](https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-2.pdf) | §2.9 定理 2.9.5：独立、有界、中心化随机变量之和的 Bernstein 不等式，同时使用总方差和单项上界。 | 应作用于独立随机项；多个检验之间无需独立即可用并集界，但必须分别验证每个检验的尾界。 |
 | [Stanley：组合数学中的 Smith 标准形](https://arxiv.org/abs/1602.00166) | §2.2 定理 2.3 的余核描述；§2.3 定理 2.4 用子式的最大公约数计算不变因子。 | 可用于核对整数线性系统的格指数和有限模计数；不能据此推断稀疏整数子集在各剩余类中的分布。 |
 | [Elsholtz–Planitzer：单位分数和与近似参数化](https://pmc.ncbi.nlm.nih.gov/articles/PMC8248158/) | §2 的相对最大公约数、式 (9) 的不可比下标互素性，以及 §3 用部分参数控制剩余自由度的计数方法。 | 原文研究固定有理数的单位分数表示；相对最大公约数可作为通用分解参考，原文的计数上界不能直接移用于其他加法方程。 |
-| [Harper：短算术级数中的光滑数上界](https://arxiv.org/pdf/1408.1662#page=13) | Smooth Numbers Result 3：按顺序抽取小素因子得到尺度合适的除数，再估计剩下的级数与加权除数和。 | 该结论是上界；要求 `log X ≤ y ≤ X` 和 `q y ≤ Z ≤ X`，不是对任意短窗口的等分布。 |
+| [Harper：短算术级数中的光滑数上界](https://arxiv.org/pdf/1408.1662v1#page=13) | v1 Smooth Numbers Result 3、§2.1：按顺序抽取小素因子得到尺度合适的除数，再估计剩下的级数与加权除数和。若 $X,y$ 充分大、$\log X\le y\le X$、$q\ge1$、$qy\le Z\le X$，则区间 $[X,X+Z]$ 内模 $q$ 任意剩余类的 $y$-光滑数个数 $\ll \frac{Z}{qX}\Psi(X,y)(\frac{Xq}{Z})^{1-\alpha}\log X$。 | $\alpha=\alpha(X,y)$ 为鞍点参数；允许非互素剩余类，证明通过最大公因数约化。这是上界，不是对任意短窗口的等分布。 |
 | [Hildebrand：短区间内没有大素因子的整数](https://doi.org/10.1093/qmath/36.1.57) | 短区间上界：光滑阈值充分大且起点、区间长度均大于该阈值时，平移区间中的计数不超过同长度初始区间的计数。 | 这是单个区间的上界，不是平移后的渐近公式，也不能直接推得多个区间的计数独立。 |
 | [Harper–Matthiesen–Shparlinski：Bounding the Additive Energy of Smooth Numbers](https://arxiv.org/abs/2612.05935) | 定理 1.1；§2.3 引理 2.4 的既约剩余类上界；§3.3 的典型解计数 | 覆盖对数幂光滑阈值；给的是相对于平凡界的次幂节省，不要写成固定幂节省。 |
 | [Balog–Blomer–Dartyge–Tenenbaum：二元型的光滑值](https://doi.org/10.4171/CMH/264) | 定理 2 与 §5：可约二元三次型的光滑值下界，包含三个一次因子的情形。 | 可约情形给出每个固定正指数下的下界，不能把该指数随规模降至零，或当成对数幂光滑阈值下的上界。 |
