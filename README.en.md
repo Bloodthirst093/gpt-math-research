@@ -11,7 +11,7 @@ A general mathematics knowledge base: references, proof methods, reproducible Le
 | Repository output | What it contains | Verification |
 | --- | --- | --- |
 | [Lean lemmas](docs/kernels.md) | Ten lemmas in four source files, covering integer sums and differences, coordinate recovery by determinants, short-product expansions, and centering identities. | Reproduced with Lean 4.36.0; only these lemmas were checked. |
-| [Counterexamples and failed approaches](docs/research-notes.md) | Three general counterexamples: repeated congruences need not be independent, congruence plus approximate equality does not imply exact equality, and taking absolute values term by term can erase cancellation. | Explicit written counterexamples, not Lean verification. |
+| [Counterexamples and failed approaches](docs/research-notes.md) | Four general counterexamples: repeated congruences need not be independent, congruence plus approximate equality does not imply exact equality, taking absolute values term by term can erase cancellation, and matching separate residue histograms does not determine additive energy. | Written proofs; F04 includes exact checks for 50 primes, not Lean verification. |
 | [Ideas awaiting verification](docs/research-notes.md) | Two directions: group constraints by rank, and track how errors depend on parameters that vary with scale. | Research ideas, not proved results. |
 
 ## Browse and reproduce
